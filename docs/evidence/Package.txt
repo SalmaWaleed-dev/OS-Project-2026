@@ -1,0 +1,32 @@
+Nexora.exe: PE32+ executable for MS Windows 5.02 (GUI), x86-64, 20 sections
+f36b46f1e519873486f620195a6d8d27b49a12a298742c94eb86fc4e43ce171e  Nexora.exe
+./Nexora.exe: OK
+./Qt6Core.dll: OK
+./Qt6Gui.dll: OK
+./Qt6Network.dll: OK
+./Qt6Widgets.dll: OK
+./README.txt: OK
+./libgcc_s_seh-1.dll: OK
+./libstdc++-6.dll: OK
+./libwinpthread-1.dll: OK
+./licenses/Apache-2.0.txt: OK
+./licenses/GCC-runtime.txt: OK
+./licenses/GPL-3.0-only.txt: OK
+./licenses/LGPL-3.0-only.txt: OK
+./licenses/Lato.txt: OK
+./licenses/MinGW-w64.txt: OK
+./licenses/Noto-OFL.txt: OK
+./licenses/Qt-third-party.txt: OK
+./licenses/Unicode-3.0.txt: OK
+./licenses/Unicode-DFS-2016.txt: OK
+./licenses/nlohmann-json.txt: OK
+./platforms/qwindows.dll: OK
+./styles/qmodernwindowsstyle.dll: OK
+Capture home exited 0
+Nexora/docs/screenshots/wine/home.png PNG 1440x810 1440x810+0+0 8-bit sRGB 472028B 0.000u 0:00.000
+Capture setup exited 0
+Nexora/docs/screenshots/wine/setup.png PNG 1440x810 1440x810+0+0 8-bit sRGB 405902B 0.000u 0:00.000
+Capture network exited 0
+Nexora/docs/screenshots/wine/network.png PNG 1440x810 1440x810+0+0 8-bit sRGB 245217B 0.000u 0:00.000
+Capture local exited 0
+Nexora/docs/screenshots/wine/local.png PNG 1440x810 1440x810+0+0 8-bit sRGB 226495B 0.000u 0:00.000

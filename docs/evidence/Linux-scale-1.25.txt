@@ -1,0 +1,10 @@
+Internal ctest changing into directory: /workspace/work/build
+Test project /workspace/work/build
+    Start 5: chat_tests
+1/2 Test #5: chat_tests .......................   Passed    0.91 sec
+    Start 6: gui_tests
+2/2 Test #6: gui_tests ........................   Passed    2.91 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   3.83 sec

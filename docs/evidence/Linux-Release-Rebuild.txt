@@ -1,0 +1,25 @@
+Preset CMake variables:
+
+  CMAKE_BUILD_TYPE="Release"
+
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/work/verify/Nexora/build/release
+[0/2] Re-checking globbed directories...
+[1/20] Automatic MOC for target nexora_gui
+[2/20] Building CXX object CMakeFiles/nexora_gui.dir/nexora_gui_autogen/mocs_compilation.cpp.o
+[3/20] Building CXX object CMakeFiles/network_tests.dir/tests/network/main.cpp.o
+[4/20] Building CXX object CMakeFiles/nexora_gui.dir/src/gui/MainWindow.cpp.o
+[5/20] Building CXX object CMakeFiles/nexora_gui.dir/src/gui/components/ChoiceCard.cpp.o
+[6/20] Building CXX object CMakeFiles/nexora_gui.dir/src/gui/pages/ChatPage.cpp.o
+[7/20] Linking CXX static library libnexora_gui.a
+[8/20] Automatic MOC for target chat_tests
+[9/19] Automatic MOC for target gui_tests
+[10/18] Building CXX object CMakeFiles/local_tests.dir/tests/local/main.cpp.o
+[11/18] Building CXX object CMakeFiles/chat_tests.dir/tests/gui/chat.cpp.o
+[12/18] Linking CXX executable network_tests
+[13/18] Linking CXX executable local_tests
+[14/18] Linking CXX executable Nexora
+[15/18] Linking CXX executable chat_tests
+[16/18] Building CXX object CMakeFiles/gui_tests.dir/tests/gui/main.cpp.o
+[17/18] Linking CXX executable gui_tests

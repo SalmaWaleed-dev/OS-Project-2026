@@ -1,0 +1,12 @@
+Internal ctest changing into directory: /workspace/work/winbuild
+Test project /workspace/work/winbuild
+    Start 2: network_tests
+    Test #2: network_tests ....................   Passed    9.44 sec
+    Start 2: network_tests
+    Test #2: network_tests ....................   Passed    9.42 sec
+    Start 2: network_tests
+1/1 Test #2: network_tests ....................   Passed    9.30 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =  28.16 sec

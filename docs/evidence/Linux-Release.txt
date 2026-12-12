@@ -1,0 +1,17 @@
+Test project /workspace/work/verify/Nexora/build/release
+    Start 1: common_tests
+1/6 Test #1: common_tests .....................   Passed    0.00 sec
+    Start 2: network_tests
+2/6 Test #2: network_tests ....................   Passed    6.83 sec
+    Start 3: local_tests
+3/6 Test #3: local_tests ......................   Passed    6.86 sec
+    Start 4: integration_tests
+4/6 Test #4: integration_tests ................   Passed    1.69 sec
+    Start 5: chat_tests
+5/6 Test #5: chat_tests .......................   Passed    0.88 sec
+    Start 6: gui_tests
+6/6 Test #6: gui_tests ........................   Passed    2.36 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =  18.64 sec

@@ -1,0 +1,173 @@
+Internal ctest changing into directory: /workspace/work/build
+UpdateCTestConfiguration  from :/workspace/work/build/DartConfiguration.tcl
+Parse Config file:/workspace/work/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/workspace/work/build/DartConfiguration.tcl
+Parse Config file:/workspace/work/build/DartConfiguration.tcl
+Test project /workspace/work/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: common_tests
+
+1: Test command: /workspace/work/build/common_tests
+1: Working Directory: /workspace/work/build
+1: Environment variables: 
+1:  QT_QPA_PLATFORM=offscreen
+1: Test timeout computed to be: 120
+1/6 Test #1: common_tests .....................   Passed    0.00 sec
+test 2
+    Start 2: network_tests
+
+2: Test command: /workspace/work/build/network_tests
+2: Working Directory: /workspace/work/build
+2: Environment variables: 
+2:  QT_QPA_PLATFORM=offscreen
+2: Test timeout computed to be: 120
+2: PASS strict schemas and 64-bit round trips
+2: PASS fragmented and coalesced frames, EOF, limits, short writes and stalled reader
+2: PASS exclusive listener, host token, simultaneous duplicates, three senders, 60 ordered echoes per client
+2: PASS invalid send, forged identity rejected, abrupt close, capacity, guest leave, server stop and refusal
+2: PASS five restarts with host-triggered room closure
+2: PASS admitted stalled reader evicted, host usable after 897 sends
+2: PASS cancellation, identity verification, handshake deadlines, idle receive and bounded shutdown
+2/6 Test #2: network_tests ....................   Passed    7.18 sec
+test 3
+    Start 3: local_tests
+
+3: Test command: /workspace/work/build/local_tests
+3: Working Directory: /workspace/work/build
+3: Environment variables: 
+3:  QT_QPA_PLATFORM=offscreen
+3: Test timeout computed to be: 120
+3: PASS queue, ABI, locking and cancellation
+3: PASS membership, history, lifecycle and missed notifications
+3: PASS four processes, 144 ordered broadcasts per process
+3: PASS normal and abrupt process exits
+3: PASS bounded failure after lock abandonment
+3/6 Test #3: local_tests ......................   Passed    6.83 sec
+test 4
+    Start 4: integration_tests
+
+4: Test command: /workspace/work/build/integration_tests
+4: Working Directory: /workspace/work/build
+4: Environment variables: 
+4:  QT_QPA_PLATFORM=offscreen
+4: Test timeout computed to be: 120
+4: ********* Start testing of IntegrationTests *********
+4: Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+4: PASS   : IntegrationTests::initTestCase()
+4: PASS   : IntegrationTests::navigation()
+4: QWARN  : IntegrationTests::failureAndCancellation() session failed with code 1
+4: PASS   : IntegrationTests::failureAndCancellation()
+4: PASS   : IntegrationTests::cancelBlockedLocalJoin()
+4: PASS   : IntegrationTests::reentrantRestart()
+4: QWARN  : IntegrationTests::sessions(loopback TCP) session failed with code 5
+4: QWARN  : IntegrationTests::sessions(loopback TCP) submit failed with code 1
+4: QWARN  : IntegrationTests::sessions(loopback TCP) session failed with code 10
+4: PASS   : IntegrationTests::sessions(loopback TCP)
+4: QWARN  : IntegrationTests::sessions(shared memory) session failed with code 5
+4: QWARN  : IntegrationTests::sessions(shared memory) submit failed with code 1
+4: QWARN  : IntegrationTests::sessions(shared memory) session failed with code 10
+4: PASS   : IntegrationTests::sessions(shared memory)
+4: PASS   : IntegrationTests::cleanupTestCase()
+4: Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 1584ms
+4: ********* Finished testing of IntegrationTests *********
+4/6 Test #4: integration_tests ................   Passed    1.65 sec
+test 5
+    Start 5: chat_tests
+
+5: Test command: /workspace/work/build/chat_tests
+5: Working Directory: /workspace/work/build
+5: Environment variables: 
+5:  QT_QPA_PLATFORM=offscreen
+5: Test timeout computed to be: 120
+5: ********* Start testing of ChatTests *********
+5: Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+5: PASS   : ChatTests::initTestCase()
+5: PASS   : ChatTests::membershipAndActions()
+5: QWARN  : ChatTests::composer() This plugin does not support raise()
+5: QWARN  : ChatTests::composer() This plugin does not support grabbing the keyboard
+5: PASS   : ChatTests::composer()
+5: PASS   : ChatTests::fallbackEmojiStaySelectable()
+5: PASS   : ChatTests::bubblesAndScrolling()
+5: PASS   : ChatTests::cleanupTestCase()
+5: Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 1154ms
+5: ********* Finished testing of ChatTests *********
+5/6 Test #5: chat_tests .......................   Passed    1.20 sec
+test 6
+    Start 6: gui_tests
+
+6: Test command: /workspace/work/build/gui_tests
+6: Working Directory: /workspace/work/build
+6: Environment variables: 
+6:  QT_QPA_PLATFORM=offscreen
+6: Test timeout computed to be: 120
+6: ********* Start testing of WindowTests *********
+6: Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+6: PASS   : WindowTests::initTestCase()
+6: QWARN  : WindowTests::navigationAndSettings() This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::navigationAndSettings()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::dialogValidationAndClipboard() This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::dialogValidationAndClipboard()
+6: QWARN  : WindowTests::cancelDuringHandshake(back to home) This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::cancelDuringHandshake(back to home)
+6: QWARN  : WindowTests::cancelDuringHandshake(close window) This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::cancelDuringHandshake(close window)
+6: QWARN  : WindowTests::localProcessPair() This plugin does not support propagateSizeHints()
+6: ********* Start testing of WindowTests *********
+6: Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+6: PASS   : WindowTests::initTestCase()
+6: QWARN  : WindowTests::localProcessPair() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::localProcessPair() This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::localProcessPair() session failed with code 10
+6: QWARN  : WindowTests::localProcessPair() This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::localProcessPair()
+6: PASS   : WindowTests::cleanupTestCase()
+6: Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 388ms
+6: ********* Finished testing of WindowTests *********
+6: PASS   : WindowTests::localProcessPair()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) session failed with code 5
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(network) session failed with code 10
+6: QWARN  : WindowTests::liveSessions(network) This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::liveSessions(network)
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) session failed with code 5
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: QWARN  : WindowTests::liveSessions(local) session failed with code 10
+6: QWARN  : WindowTests::liveSessions(local) This plugin does not support propagateSizeHints()
+6: PASS   : WindowTests::liveSessions(local)
+6: PASS   : WindowTests::cleanupTestCase()
+6: Totals: 9 passed, 0 failed, 0 skipped, 0 blacklisted, 2792ms
+6: ********* Finished testing of WindowTests *********
+6/6 Test #6: gui_tests ........................   Passed    2.83 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =  19.69 sec

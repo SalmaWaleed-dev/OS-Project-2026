@@ -1,0 +1,25 @@
+<RCC>
+ <qresource prefix="/">
+  <file>styles/main.qss</file><file>styles/network.qss</file><file>styles/local.qss</file>
+  <file>fonts/Lato-Regular.ttf</file><file>fonts/Lato-Bold.ttf</file><file>fonts/Lato-Heavy.ttf</file>
+  <file>images/home.png</file><file>images/setup.png</file><file>images/rail.png</file>
+  <file>logo/nexora.png</file><file>logo/small.png</file>
+  <file>fonts/NotoEmoji-Regular.ttf</file>
+  <file>emoji/1f389.png</file>
+  <file>emoji/1f44b.png</file>
+  <file>emoji/1f44d.png</file>
+  <file>emoji/1f44f.png</file>
+  <file>emoji/1f49c.png</file>
+  <file>emoji/1f525.png</file>
+  <file>emoji/1f600.png</file>
+  <file>emoji/1f602.png</file>
+  <file>emoji/1f60a.png</file>
+  <file>emoji/1f64f.png</file>
+  <file>emoji/1f680.png</file>
+  <file>emoji/1f91d.png</file>
+  <file>emoji/1f973.png</file>
+  <file>emoji/2705.png</file>
+  <file>emoji/2764.png</file>
+  <file>emoji/2b50.png</file>
+ </qresource>
+</RCC>

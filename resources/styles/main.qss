@@ -1,0 +1,23 @@
+QLabel { color: #f8f7ff; background: transparent; }
+QToolTip { color: #faf7ff; background: #18153d; border: 1px solid #7357e8; padding: 5px; }
+QDialog { background: #0b1030; border: 1px solid #7559e5; border-radius: 14px; }
+QDialog QPushButton, #settingsPage QPushButton[action="true"] {
+  background: qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 #8425e7,stop:1 #391aca);
+  color: white; font-weight: bold; min-height: 25px; padding: 7px 20px; border: 1px solid #975dfe; border-radius: 17px;
+}
+QDialog QPushButton[secondary="true"], #settingsPage QPushButton[secondary="true"] {
+  background: #141b41; color: #e1defd; border-color: #53568d;
+}
+QDialog QPushButton[danger="true"] { background: #540c29; color: #ffa1bc; border-color: #ed3964; }
+QDialog QPushButton:hover, #settingsPage QPushButton[action="true"]:hover { background: #6432be; }
+QDialog QPushButton:focus, #settingsPage QPushButton[action="true"]:focus { border-color: white; }
+QDialog QLineEdit, QDialog QComboBox, #settingsPage QLineEdit {
+  background: #080f29; border: 1px solid #684dc4; color: #f5f6ff; selection-background-color: #652eeb;
+  padding: 8px 12px; border-radius: 12px; min-height: 25px;
+}
+QDialog QComboBox QAbstractItemView { background: #131637; color: #fff; selection-background-color: #5023a2; }
+QDialog QLineEdit:focus, #settingsPage QLineEdit:focus { border-color: #ac85ff; }
+QScrollBar:vertical { background: transparent; border: none; width: 7px; }
+QScrollBar::handle:vertical { background: #4c489c; min-height: 15px; border-radius: 3px; }
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical,QScrollBar::sub-page:vertical { background: transparent; }
